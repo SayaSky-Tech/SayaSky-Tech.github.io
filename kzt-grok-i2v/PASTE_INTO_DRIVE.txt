@@ -1,0 +1,11 @@
+KZT Soft-3D Boy — Grok Imagine Video job
+
+SOURCE IMAGE: kzt_boy_ask_for_grok_i2v.jpg  (same folder as this file)
+
+PROMPT (paste into Grok Imagine Video):
+Premium soft-3D CGI preschool boy, continuous natural animation like high-end 3D anime / BabyBus. Keep identity locked: curly brown hair, blue hoodie, jeans, blue sneakers with yellow stars, cream studio backdrop. Animate: gentle idle breath, then RIGHT arm smoothly raises and reaches forward palm-up politely asking Mama for a cookie, mouth opens as if speaking. Locked camera. No Ken Burns zoom. No morph ghosts. No double limbs. No whole-image shake. Vertical 9:16. About 6–8 seconds. Music-free.
+
+REJECT IF: morph ghosts, double arms, flipbook jumps, camera shake, music, app-ad framing.
+
+OUTPUT: kzt_boy_grok_i2v_ask.mp4  (9:16, ~6-8s, music-free)
+PUT FILE HERE: same Drive folder OR docs/social/grok_i2v_drive_pack/out/

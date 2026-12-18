@@ -1,0 +1,9 @@
+Public pack for Grok bot (no login needed):
+
+Brief: https://sayasky-tech.github.io/kzt-grok-i2v/GROK_BOT_BRIEF.md
+Paste prompt: https://sayasky-tech.github.io/kzt-grok-i2v/PASTE_INTO_DRIVE.txt
+Source still: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_ask_for_grok_i2v.jpg
+Idle ref: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_idle_for_grok_i2v.jpg
+Mama ref: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_mama_offer.jpg
+
+Folder: https://sayasky-tech.github.io/kzt-grok-i2v/
