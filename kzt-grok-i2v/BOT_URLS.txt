@@ -2,8 +2,10 @@ Public pack for Grok bot (no login needed):
 
 Brief: https://sayasky-tech.github.io/kzt-grok-i2v/GROK_BOT_BRIEF.md
 Paste prompt: https://sayasky-tech.github.io/kzt-grok-i2v/PASTE_INTO_DRIVE.txt
-Source still: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_ask_for_grok_i2v.jpg
-Idle ref: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_idle_for_grok_i2v.jpg
+Start still (idle, arm down): https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_idle_for_grok_i2v.jpg
+Ask ref: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_boy_ask_for_grok_i2v.jpg
 Mama ref: https://sayasky-tech.github.io/kzt-grok-i2v/kzt_mama_offer.jpg
+Raw brief: https://raw.githubusercontent.com/SayaSky-Tech/SayaSky-Tech.github.io/main/kzt-grok-i2v/GROK_BOT_BRIEF.md
 
 Folder: https://sayasky-tech.github.io/kzt-grok-i2v/
+Current job: Take5 full 22-26s story with Arabic visemes. Not a 6-8s pose plate.

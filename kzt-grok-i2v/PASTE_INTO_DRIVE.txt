@@ -1,11 +1,15 @@
-KZT Soft-3D Boy — Grok Imagine Video job
+KZT Soft-3D — Grok Imagine Video job (FULL STORY + ARABIC VISEMES)
 
-SOURCE IMAGE: kzt_boy_ask_for_grok_i2v.jpg  (same folder as this file)
+START IMAGE: kzt_boy_idle_for_grok_i2v.jpg
+REFS: kzt_boy_ask_for_grok_i2v.jpg · kzt_mama_offer.jpg
 
-PROMPT (paste into Grok Imagine Video):
-Premium soft-3D CGI preschool boy, continuous natural animation like high-end 3D anime / BabyBus. Keep identity locked: curly brown hair, blue hoodie, jeans, blue sneakers with yellow stars, cream studio backdrop. Animate: gentle idle breath, then RIGHT arm smoothly raises and reaches forward palm-up politely asking Mama for a cookie, mouth opens as if speaking. Locked camera. No Ken Burns zoom. No morph ghosts. No double limbs. No whole-image shake. Vertical 9:16. About 6–8 seconds. Music-free.
+PROMPT:
+Premium soft-3D CGI preschool manners story, continuous natural animation like BabyBus. Identity lock: curly brown hair boy in blue hoodie + jeans + blue sneakers with yellow stars; warm Mama nearby; cookie on small wooden table; cozy sunlit home (not empty void). Story: boy reaches for cookie without asking → Mama gently sad → boy pauses and puts cookie back → raises arm politely asking → Mama smiles and offers cookie. Locked camera. No morph ghosts. No double limbs. No shake. Vertical 9:16. About 22–26 seconds. Music-free silent video.
 
-REJECT IF: morph ghosts, double arms, flipbook jumps, camera shake, music, app-ad framing.
+MOUTH LOCK:
+Boy closed/soft smile except the please line. Ask visemes «لَوْ سَمَحْتِ يَا ماما»: لو rounded → سمحت spread/teeth close on م → pause lips fully closed → يا wide open → ماما close/open/close/open.
+Mama closed smile until reply «تَفَضَّلْ يَا حَبِيبِي. أَحْسَنْتْ» with bilabial ب, then closed smile while offering cookie.
+Forbidden: generic talk flap, English O, mouth moving in silence, leftover talking, 6–8s pose plate.
 
-OUTPUT: kzt_boy_grok_i2v_ask.mp4  (9:16, ~6-8s, music-free)
-PUT FILE HERE: same Drive folder OR docs/social/grok_i2v_drive_pack/out/
+OUTPUT: kzt_boy_grok_i2v_story_take5.mp4
+PUT FILE: public mp4_url on mailbox + STATUS: done + viseme timeline
