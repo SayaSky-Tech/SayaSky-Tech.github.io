@@ -1,48 +1,349 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service — Kiddy Zone Town (SayaSky)</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 48px 20px; color: #212121; background: #FFF8E8; line-height: 1.7; }
-    .wrap { max-width: 760px; margin: 0 auto; background: #FFFDF7; border-radius: 24px; padding: 36px 32px; }
-    .badge { display: inline-block; background: #FFF8E1; color: #F57F17; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
-    .meta { font-size: 13px; color: #757575; margin-bottom: 24px; }
-    h1 { margin: 0 0 8px; font-size: 26px; color: #212121; }
-    h2 { margin: 24px 0 8px; font-size: 17px; color: #F57F17; }
-    p { color: #424242; margin: 0 0 12px; }
-    a { color: #F57F17; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    footer { margin-top: 28px; padding-top: 16px; font-size: 13px; color: #757575; }
-  </style>
+  <title>Terms of Service — SayaSky &amp; Kiddy Zone Town</title>
+  <meta name="description" content="Official Terms of Service for SayaSky and Kiddy Zone Town covering Google Play Billing, Kiddy Zone Plus subscriptions, free trial, cancellation, and refund policies.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F2A900'/%3E%3Cpath d='M18 39c0-9.5 7.5-17 17-17h11v6H35c-6.1 0-11 4.9-11 11v3h-6v-3zm14-2c0-4.4 3.6-8 8-8h6v6h-6c-1.1 0-2 .9-2 2v5h-6v-5z' fill='%231C2331'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">Kiddy Zone Town</span>
-    <h1>Terms of Service</h1>
-    <div class="meta">SayaSky &middot; Effective Date: December 14, 2026</div>
-    <p>These Terms of Service govern your use of Kiddy Zone Town and associated SayaSky websites and internal publishing tools ("Services").</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="SayaSky Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 14.5C5 10.36 8.36 7 12.5 7H19V10H12.5C10.01 10 8 12.01 8 14.5V17H5V14.5Z" fill="#1C2331"/>
+            <path d="M11 14.5C11 12.57 12.57 11 14.5 11H19V14H14.5C14.22 14 14 14.22 14 14.5V17H11V14.5Z" fill="#1C2331"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">SayaSky</span>
+          <span class="brand-sub" data-i18n="brandSub">Independent App Studio</span>
+        </span>
+      </a>
 
-    <h2>1. Use of Services</h2>
-    <p>Kiddy Zone Town is provided for personal, non-commercial educational use by families and children under parental supervision. Kiddy Zone Publisher is an internal tool operated exclusively by SayaSky to publish official Kiddy Zone Town educational media to authorized SayaSky social channels.</p>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="/" data-i18n="navHome">Home</a>
+        <a class="nav-link" href="/privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a class="nav-link is-active" href="/terms.html" data-i18n="navTerms">Terms of Service</a>
+      </nav>
 
-    <h2>2. Intellectual Property</h2>
-    <p>All educational content, artwork, characters, audio, and code within Kiddy Zone Town and SayaSky Services are owned by SayaSky and protected by applicable intellectual property laws.</p>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-sm btn-tonal header-support-btn" href="mailto:alsheikh0202@gmail.com?subject=Terms%20%26%20Billing%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+      </div>
+    </div>
+  </header>
 
-    <h2>3. Third-Party Platforms</h2>
-    <p>Distribution via Google Play, YouTube, TikTok, or Meta platforms is subject to the respective platform's terms and policies.</p>
+  <main class="legal-main">
+    <div class="container-narrow">
+      <a class="back-link" href="/">
+        <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span data-i18n="backHome">Back to SayaSky Home</span>
+      </a>
 
-    <h2>4. Disclaimer &amp; Limitation of Liability</h2>
-    <p>The Services are provided "as is" without warranties of any kind. To the fullest extent permitted by law, SayaSky is not liable for indirect or incidental damages arising from use of the Services.</p>
+      <section class="legal-hero">
+        <span class="pill pill-honey" data-i18n="heroBadge">SayaSky &amp; Kiddy Zone Town</span>
+        <h1 data-i18n="heroTitle">Terms of Service</h1>
+        <p data-i18n="heroIntro">
+          These Terms of Service govern your access to and use of Kiddy Zone Town (com.sayasky.kiddyzonetown), this official SayaSky website, and associated SayaSky applications and authorized internal tools ("Services").
+        </p>
+        <div class="legal-meta">
+          <span data-i18n="metaEffective">Effective Date: December 14, 2026</span>
+          <span aria-hidden="true">&middot;</span>
+          <span data-i18n="metaUpdated">Last Updated: December 26, 2026</span>
+        </div>
 
-    <h2>5. Changes &amp; Contact</h2>
-    <p>We may update these Terms periodically. For any inquiries, please <a href="mailto:alsheikh0202@gmail.com">contact our support team</a>.</p>
+        <div class="legal-summary-grid">
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum1Title">Parent-Gated Purchases</strong>
+            <span data-i18n="sum1Desc">Kiddy Zone Plus plans and packs require passing a parental gate before checkout.</span>
+          </div>
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum2Title">Cancel Anytime in Google Play</strong>
+            <span data-i18n="sum2Desc">Manage trials and subscriptions directly in your Google Play account settings.</span>
+          </div>
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum3Title">Google Play Refund Policy</strong>
+            <span data-i18n="sum3Desc">All billing and refunds are handled securely under official Google Play policies.</span>
+          </div>
+        </div>
+      </section>
 
-    <footer>
-      <a href="/">Home</a> &middot; <a href="/privacy.html">Privacy Policy</a> &middot; <a href="mailto:alsheikh0202@gmail.com">Contact Support</a>
-    </footer>
+      <article class="legal-doc">
+        <section class="legal-section">
+          <h2><span class="section-num">1</span><span data-i18n="s1Title">Use of Services</span></h2>
+          <p data-i18n="s1p1">
+            Kiddy Zone Town is provided for personal, non-commercial educational use by families and children under parental supervision. You agree not to reverse engineer, redistribute, resell, or misuse any part of our Services.
+          </p>
+          <p data-i18n="s1p2">
+            Internal brand tools operated by SayaSky (such as Kiddy Zone Publisher) are restricted exclusively to authorized SayaSky personnel for publishing official educational media to authorized SayaSky channels.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">2</span><span data-i18n="s2Title">Kiddy Zone Plus &amp; Google Play Billing</span></h2>
+          <p data-i18n="s2p1">
+            Kiddy Zone Town offers free core learning experiences alongside optional paid content under Kiddy Zone Plus. All optional purchases sit behind a Parental Gate and are billed securely through Google Play Billing:
+          </p>
+          <ul class="legal-list">
+            <li><strong data-i18n="s2li1Label">Kiddy Zone Plus — Annual Subscription:</strong> <span data-i18n="s2li1Body">An auto-renewing annual plan that may include a 7-day free trial for eligible new subscribers. If not canceled before the trial ends, the subscription automatically converts to the annual plan at the price shown in Google Play.</span></li>
+            <li><strong data-i18n="s2li2Label">Kiddy Zone Plus — Monthly Subscription:</strong> <span data-i18n="s2li2Body">An auto-renewing monthly plan billed through your Google Play account until canceled.</span></li>
+            <li><strong data-i18n="s2li3Label">Lifetime Family Unlock:</strong> <span data-i18n="s2li3Body">A one-time non-consumable purchase that grants permanent access to Kiddy Zone Plus content for the purchasing Google Play account (and eligible Google Play Family Library where supported).</span></li>
+            <li><strong data-i18n="s2li4Label">Season Packs:</strong> <span data-i18n="s2li4Body">Optional one-time themed content expansions (such as Kindness School seasonal story packs) available individually or included with active Kiddy Zone Plus access.</span></li>
+          </ul>
+          <p data-i18n="s2p2">
+            Local pricing, applicable taxes, and renewal dates are clearly displayed inside Google Play before you confirm any purchase.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">3</span><span data-i18n="s3Title">Managing &amp; Canceling Subscriptions</span></h2>
+          <p data-i18n="s3p1">
+            Auto-renewing subscriptions (Annual and Monthly) renew automatically unless canceled at least 24 hours before the end of the current billing period or free trial.
+          </p>
+          <ul class="legal-list">
+            <li><strong data-i18n="s3li1Label">How to cancel:</strong> <span data-i18n="s3li1Body">Open the Google Play Store app on your Android device &rarr; tap your profile icon &rarr; select Payments &amp; subscriptions &rarr; Subscriptions &rarr; select Kiddy Zone Town &rarr; tap Cancel subscription.</span></li>
+            <li><strong data-i18n="s3li2Label">Important note:</strong> <span data-i18n="s3li2Body">Simply uninstalling the app does not cancel an active Google Play subscription. After canceling, you retain access through the end of your current paid period or trial.</span></li>
+            <li><strong data-i18n="s3li3Label">Restoring purchases:</strong> <span data-i18n="s3li3Body">Reinstalling the app or switching devices with the same Google Play account allows you to restore active subscriptions, Lifetime Family unlocks, and Season Packs directly in the parent area.</span></li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">4</span><span data-i18n="s4Title">Refund Policy</span></h2>
+          <p>
+            <span data-i18n="s4p1Pre">Because all in-app purchases and subscriptions are processed exclusively by Google Play Billing, refund requests are handled in accordance with the official </span><a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer" data-i18n="s4p1Link">Google Play Refund Policy</a><span data-i18n="s4p1Post">.</span>
+          </p>
+          <p data-i18n="s4p2">
+            To request a refund, visit your Google Play order history or Google Play Help. If you ever experience a technical issue restoring a valid purchase or accessing unlocked content, please reach out to our support team with your Google Play order reference and we will help promptly.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">5</span><span data-i18n="s5Title">Intellectual Property</span></h2>
+          <p data-i18n="s5p1">
+            All educational games, original artwork, soft-3D characters, scripts, localized studio voice recordings, trademarks, and source code within Kiddy Zone Town and SayaSky Services are the exclusive property of SayaSky and are protected under applicable copyright and intellectual property laws.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">6</span><span data-i18n="s6Title">Third-Party Platforms &amp; Privacy</span></h2>
+          <p>
+            <span data-i18n="s6p1Pre">Distribution via Google Play and any official SayaSky media publishing on YouTube, TikTok, or Meta platforms remain subject to each platform's respective terms and policies. Our handling of diagnostics and privacy is detailed in our </span><a href="/privacy.html" data-i18n="s6p1Link">Privacy Policy</a><span data-i18n="s6p1Post">.</span>
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">7</span><span data-i18n="s7Title">Disclaimer, Liability &amp; Updates</span></h2>
+          <p data-i18n="s7p1">
+            The Services are provided "as is" and "as available" without warranties of any kind, to the extent permitted by applicable law. To the fullest extent permitted by law, SayaSky is not liable for indirect, incidental, or consequential damages arising from use of the Services.
+          </p>
+          <p data-i18n="s7p2">
+            We may update these Terms periodically to reflect new products, billing features, or legal requirements. Continued use of the Services after updates take effect constitutes acceptance of the revised Terms.
+          </p>
+          <div class="legal-callout">
+            <span data-i18n="s7Callout">Need billing help or have a question about these Terms?</span>
+            <a href="mailto:alsheikh0202@gmail.com?subject=Terms%20%26%20Billing%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+          </div>
+        </section>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <span class="brand-mark" style="width:30px;height:30px;border-radius:10px;" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M5 14.5C5 10.36 8.36 7 12.5 7H19V10H12.5C10.01 10 8 12.01 8 14.5V17H5V14.5Z" fill="#1C2331"/>
+              <path d="M11 14.5C11 12.57 12.57 11 14.5 11H19V14H14.5C14.22 14 14 14.22 14 14.5V17H11V14.5Z" fill="#1C2331"/>
+            </svg>
+          </span>
+          <span data-i18n="footerCopy">&copy; 2026 SayaSky. Independent Mobile App Studio.</span>
+        </div>
+        <div class="footer-links">
+          <a href="/" data-i18n="navHome">Home</a>
+          <a href="/privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+          <a href="/terms.html" data-i18n="navTerms">Terms of Service</a>
+          <a href="mailto:alsheikh0202@gmail.com?subject=Terms%20%26%20Billing%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const dict = {
+        en: {
+          pageTitle: "Terms of Service — SayaSky & Kiddy Zone Town",
+          brandSub: "Independent App Studio",
+          navHome: "Home",
+          navPrivacy: "Privacy Policy",
+          navTerms: "Terms of Service",
+          contactSupport: "Contact Support",
+          backHome: "Back to SayaSky Home",
+          heroBadge: "SayaSky & Kiddy Zone Town",
+          heroTitle: "Terms of Service",
+          heroIntro: "These Terms of Service govern your access to and use of Kiddy Zone Town (com.sayasky.kiddyzonetown), this official SayaSky website, and associated SayaSky applications and authorized internal tools (\"Services\").",
+          metaEffective: "Effective Date: December 14, 2026",
+          metaUpdated: "Last Updated: December 26, 2026",
+          sum1Title: "Parent-Gated Purchases",
+          sum1Desc: "Kiddy Zone Plus plans and packs require passing a parental gate before checkout.",
+          sum2Title: "Cancel Anytime in Google Play",
+          sum2Desc: "Manage trials and subscriptions directly in your Google Play account settings.",
+          sum3Title: "Google Play Refund Policy",
+          sum3Desc: "All billing and refunds are handled securely under official Google Play policies.",
+          s1Title: "Use of Services",
+          s1p1: "Kiddy Zone Town is provided for personal, non-commercial educational use by families and children under parental supervision. You agree not to reverse engineer, redistribute, resell, or misuse any part of our Services.",
+          s1p2: "Internal brand tools operated by SayaSky (such as Kiddy Zone Publisher) are restricted exclusively to authorized SayaSky personnel for publishing official educational media to authorized SayaSky channels.",
+          s2Title: "Kiddy Zone Plus & Google Play Billing",
+          s2p1: "Kiddy Zone Town offers free core learning experiences alongside optional paid content under Kiddy Zone Plus. All optional purchases sit behind a Parental Gate and are billed securely through Google Play Billing:",
+          s2li1Label: "Kiddy Zone Plus — Annual Subscription:",
+          s2li1Body: "An auto-renewing annual plan that may include a 7-day free trial for eligible new subscribers. If not canceled before the trial ends, the subscription automatically converts to the annual plan at the price shown in Google Play.",
+          s2li2Label: "Kiddy Zone Plus — Monthly Subscription:",
+          s2li2Body: "An auto-renewing monthly plan billed through your Google Play account until canceled.",
+          s2li3Label: "Lifetime Family Unlock:",
+          s2li3Body: "A one-time non-consumable purchase that grants permanent access to Kiddy Zone Plus content for the purchasing Google Play account (and eligible Google Play Family Library where supported).",
+          s2li4Label: "Season Packs:",
+          s2li4Body: "Optional one-time themed content expansions (such as Kindness School seasonal story packs) available individually or included with active Kiddy Zone Plus access.",
+          s2p2: "Local pricing, applicable taxes, and renewal dates are clearly displayed inside Google Play before you confirm any purchase.",
+          s3Title: "Managing & Canceling Subscriptions",
+          s3p1: "Auto-renewing subscriptions (Annual and Monthly) renew automatically unless canceled at least 24 hours before the end of the current billing period or free trial.",
+          s3li1Label: "How to cancel:",
+          s3li1Body: "Open the Google Play Store app on your Android device → tap your profile icon → select Payments & subscriptions → Subscriptions → select Kiddy Zone Town → tap Cancel subscription.",
+          s3li2Label: "Important note:",
+          s3li2Body: "Simply uninstalling the app does not cancel an active Google Play subscription. After canceling, you retain access through the end of your current paid period or trial.",
+          s3li3Label: "Restoring purchases:",
+          s3li3Body: "Reinstalling the app or switching devices with the same Google Play account allows you to restore active subscriptions, Lifetime Family unlocks, and Season Packs directly in the parent area.",
+          s4Title: "Refund Policy",
+          s4p1Pre: "Because all in-app purchases and subscriptions are processed exclusively by Google Play Billing, refund requests are handled in accordance with the official ",
+          s4p1Link: "Google Play Refund Policy",
+          s4p1Post: ".",
+          s4p2: "To request a refund, visit your Google Play order history or Google Play Help. If you ever experience a technical issue restoring a valid purchase or accessing unlocked content, please reach out to our support team with your Google Play order reference and we will help promptly.",
+          s5Title: "Intellectual Property",
+          s5p1: "All educational games, original artwork, soft-3D characters, scripts, localized studio voice recordings, trademarks, and source code within Kiddy Zone Town and SayaSky Services are the exclusive property of SayaSky and are protected under applicable copyright and intellectual property laws.",
+          s6Title: "Third-Party Platforms & Privacy",
+          s6p1Pre: "Distribution via Google Play and any official SayaSky media publishing on YouTube, TikTok, or Meta platforms remain subject to each platform's respective terms and policies. Our handling of diagnostics and privacy is detailed in our ",
+          s6p1Link: "Privacy Policy",
+          s6p1Post: ".",
+          s7Title: "Disclaimer, Liability & Updates",
+          s7p1: "The Services are provided \"as is\" and \"as available\" without warranties of any kind, to the extent permitted by applicable law. To the fullest extent permitted by law, SayaSky is not liable for indirect, incidental, or consequential damages arising from use of the Services.",
+          s7p2: "We may update these Terms periodically to reflect new products, billing features, or legal requirements. Continued use of the Services after updates take effect constitutes acceptance of the revised Terms.",
+          s7Callout: "Need billing help or have a question about these Terms?",
+          footerCopy: "© 2026 SayaSky. Independent Mobile App Studio."
+        },
+        ar: {
+          pageTitle: "شروط الاستخدام — ساياسكاي و Kiddy Zone Town",
+          brandSub: "استوديو تطبيقات مستقل",
+          navHome: "الرئيسية",
+          navPrivacy: "سياسة الخصوصية",
+          navTerms: "شروط الاستخدام",
+          contactSupport: "تواصل مع الدعم",
+          backHome: "العودة إلى رئيسية ساياسكاي",
+          heroBadge: "ساياسكاي و Kiddy Zone Town",
+          heroTitle: "شروط الاستخدام",
+          heroIntro: "تحكم شروط الاستخدام هذه وصولك واستخدامك لتطبيق Kiddy Zone Town (com.sayasky.kiddyzonetown)، وهذا الموقع الرسمي لساياسكاي، والتطبيقات والأدوات الداخلية المعتمدة المرتبطة بها.",
+          metaEffective: "تاريخ السريان: 14 ديسمبر 2026",
+          metaUpdated: "آخر تحديث: 26 ديسمبر 2026",
+          sum1Title: "مشتريات محمية ببوابة للأهل",
+          sum1Desc: "تتطلب خطط وحزم Kiddy Zone Plus اجتياز بوابة للأهل قبل إتمام الشراء.",
+          sum2Title: "إلغاء في أي وقت عبر Google Play",
+          sum2Desc: "يمكنك إدارة التجربة المجانية والاشتراكات مباشرة من إعدادات حساب Google Play.",
+          sum3Title: "سياسة الاسترداد في Google Play",
+          sum3Desc: "تُدار جميع المدفوعات والاستردادات بأمان وفق سياسات Google Play الرسمية.",
+          s1Title: "استخدام الخدمات",
+          s1p1: "يُقدَّم تطبيق Kiddy Zone Town للاستخدام التعليمي الشخصي وغير التجاري للعائلات والأطفال تحت إشراف الأهل. وتوافق على عدم إجراء هندسة عكسية أو إعادة توزيع أو بيع أو إساءة استخدام أي جزء من خدماتنا.",
+          s1p2: "تقتصر أدوات النشر الداخلية التي تشغّلها ساياسكاي حصراً على فريق ساياسكاي المعتمد لنشر المحتوى التعليمي الرسمي على قنوات ساياسكاي الرسمية.",
+          s2Title: "باقة Kiddy Zone Plus وفواتير Google Play",
+          s2p1: "يقدّم Kiddy Zone Town تجربة تعلّم أساسية مجانية إلى جانب محتوى مدفوع اختياري ضمن Kiddy Zone Plus. وتوضع جميع المشتريات الاختيارية خلف بوابة للأهل وتُفوتر بأمان عبر نظام فواتير Google Play:",
+          s2li1Label: "اشتراك Kiddy Zone Plus السنوي:",
+          s2li1Body: "خطة سنوية تتجدد تلقائياً وقد تشمل تجربة مجانية لمدة 7 أيام للمشتركين الجدد المؤهلين. وإذا لم يُلغَ الاشتراك قبل انتهاء التجربة، يتحول تلقائياً إلى الاشتراك السنوي بالسعر المعروض في Google Play.",
+          s2li2Label: "اشتراك Kiddy Zone Plus الشهري:",
+          s2li2Body: "خطة شهرية تتجدد تلقائياً عبر حسابك في Google Play حتى يتم إلغاؤها.",
+          s2li3Label: "فتح العائلة مدى الحياة (Lifetime Family):",
+          s2li3Body: "شراء لمرة واحدة يمنح وصولاً دائماً إلى محتوى Kiddy Zone Plus لحساب Google Play المشتري (ولمكتبة العائلة في Google Play عند توفر الدعم).",
+          s2li4Label: "حزم المواسم (Season Packs):",
+          s2li4Body: "توسعات محتوى موسمية اختيارية تُشترى لمرة واحدة (مثل حزم قصص مدرسة اللطف) بشكل منفرد أو ضمن اشتراك Kiddy Zone Plus النشط.",
+          s2p2: "تُعرض الأسعار المحلية والضرائب المطبقة ومواعيد التجديد بوضوح داخل Google Play قبل تأكيد أي عملية شراء.",
+          s3Title: "إدارة الاشتراكات وإلغاؤها",
+          s3p1: "تتجدد الاشتراكات التلقائية (السنوية والشهرية) تلقائياً ما لم يتم إلغاؤها قبل 24 ساعة على الأقل من نهاية فترة الفوترة الحالية أو التجربة المجانية.",
+          s3li1Label: "كيفية الإلغاء:",
+          s3li1Body: "افتح تطبيق متجر Google Play على جهاز Android ← اضغط على أيقونة ملفك الشخصي ← اختر الدفعات والاشتراكات ← الاشتراكات ← اختر Kiddy Zone Town ← اضغط إلغاء الاشتراك.",
+          s3li2Label: "ملاحظة مهمة:",
+          s3li2Body: "إزالة التطبيق من الجهاز لا تُلغي الاشتراك النشط في Google Play. وبعد الإلغاء يستمر وصولك حتى نهاية الفترة المدفوعة أو التجربة المجانية الحالية.",
+          s3li3Label: "استعادة المشتريات:",
+          s3li3Body: "عند إعادة تثبيت التطبيق أو تغيير الجهاز باستخدام نفس حساب Google Play يمكنك استعادة اشتراكاتك النشطة أو فتح العائلة مدى الحياة أو حزم المواسم مباشرة من قسم الأهل.",
+          s4Title: "سياسة الاسترداد",
+          s4p1Pre: "نظراً لأن جميع المشتريات والاشتراكات داخل التطبيق تُعالج حصراً عبر نظام فواتير Google Play، فإن طلبات الاسترداد تخضع إلى ",
+          s4p1Link: "سياسة الاسترداد الرسمية في Google Play",
+          s4p1Post: ".",
+          s4p2: "لطلب استرداد، يُرجى مراجعة سجل الطلبات أو مركز مساعدة Google Play. وإذا واجهت أي مشكلة تقنية في استعادة شراء صالح أو فتح محتوى، تواصل مع فريق الدعم وسنساعدك فوراً.",
+          s5Title: "الملكية الفكرية",
+          s5p1: "جميع الألعاب التعليمية والرسوميات الأصلية والشخصيات والنصوص والتسجيلات الصوتية متعددة اللغات والعلامات التجارية والشيفرة البرمجية داخل Kiddy Zone Town وخدمات ساياسكاي هي ملكية حصرية لساياسكاي ومحمية بموجب قوانين حقوق النشر والملكية الفكرية.",
+          s6Title: "المنصات الخارجية والخصوصية",
+          s6p1Pre: "يخضع التوزيع عبر Google Play وأي نشر إعلامي رسمي لساياسكاي على YouTube أو TikTok أو Meta لشروط وسياسات كل منصة. وتُفصّل ",
+          s6p1Link: "سياسة الخصوصية",
+          s6p1Post: " لدينا كيفية تعاملنا مع الإحصاءات والخصوصية.",
+          s7Title: "إخلاء المسؤولية والتحديثات",
+          s7p1: "تُقدَّم الخدمات «كما هي» و«كما هي متاحة» دون ضمانات من أي نوع ضمن الحدود التي يسمح بها القانون. ولا تتحمل ساياسكاي المسؤولية عن أي أضرار غير مباشرة أو عرضية ناتجة عن استخدام الخدمات.",
+          s7p2: "قد نحدّث هذه الشروط دورياً لتعكس المنتجات الجديدة أو مزايا الفوترة أو المتطلبات القانونية، ويعني استمرار استخدامك للخدمات قبولك للشروط المحدّثة.",
+          s7Callout: "هل تحتاج مساعدة في الفوترة أو لديك استفسار حول الشروط؟",
+          footerCopy: "© 2026 ساياسكاي (SayaSky). استوديو تطبيقات مستقل."
+        }
+      };
+
+      const buttons = document.querySelectorAll("[data-lang-btn]");
+      function applyLang(lang) {
+        const chosen = lang === "ar" ? "ar" : "en";
+        const strings = dict[chosen];
+        document.documentElement.lang = chosen;
+        document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+        document.title = strings.pageTitle;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (Object.prototype.hasOwnProperty.call(strings, key)) {
+            el.textContent = strings[key];
+          }
+        });
+        buttons.forEach(function (btn) {
+          const active = btn.getAttribute("data-lang-btn") === chosen;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        try {
+          localStorage.setItem("sayasky_lang", chosen);
+        } catch (e) {}
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-lang-btn"));
+        });
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const paramLang = params.get("lang");
+      let saved = null;
+      try {
+        saved = localStorage.getItem("sayasky_lang");
+      } catch (e) {}
+      if (paramLang === "ar" || paramLang === "en") {
+        applyLang(paramLang);
+      } else if (saved === "ar") {
+        applyLang("ar");
+      }
+    })();
+  </script>
 </body>
 </html>

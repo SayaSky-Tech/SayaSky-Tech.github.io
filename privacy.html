@@ -1,49 +1,324 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Kiddy Zone Town (SayaSky)</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 48px 20px; color: #212121; background: #FFF8E8; line-height: 1.7; }
-    .wrap { max-width: 760px; margin: 0 auto; background: #FFFDF7; border-radius: 24px; padding: 36px 32px; }
-    .badge { display: inline-block; background: #FFF8E1; color: #F57F17; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
-    .meta { font-size: 13px; color: #757575; margin-bottom: 24px; }
-    h1 { margin: 0 0 8px; font-size: 26px; color: #212121; }
-    h2 { margin: 24px 0 8px; font-size: 17px; color: #F57F17; }
-    p { color: #424242; margin: 0 0 12px; }
-    a { color: #F57F17; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    footer { margin-top: 28px; padding-top: 16px; font-size: 13px; color: #757575; }
-  </style>
+  <title>Privacy Policy — SayaSky &amp; Kiddy Zone Town</title>
+  <meta name="description" content="Official Privacy Policy for SayaSky and Kiddy Zone Town covering children's privacy (COPPA, GDPR, Google Play Families), non-advertising analytics, and Google Play Billing.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F2A900'/%3E%3Cpath d='M18 39c0-9.5 7.5-17 17-17h11v6H35c-6.1 0-11 4.9-11 11v3h-6v-3zm14-2c0-4.4 3.6-8 8-8h6v6h-6c-1.1 0-2 .9-2 2v5h-6v-5z' fill='%231C2331'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">Kiddy Zone Town</span>
-    <h1>Privacy Policy</h1>
-    <div class="meta">SayaSky &middot; Effective Date: February 18, 2026 (Updated December 14, 2026)</div>
-    <p>SayaSky ("we", "our", or "us") is committed to protecting the privacy of our users, especially children. This Privacy Policy explains how information is handled across the Kiddy Zone Town mobile application and our internal SayaSky publishing tools.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="SayaSky Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 14.5C5 10.36 8.36 7 12.5 7H19V10H12.5C10.01 10 8 12.01 8 14.5V17H5V14.5Z" fill="#1C2331"/>
+            <path d="M11 14.5C11 12.57 12.57 11 14.5 11H19V14H14.5C14.22 14 14 14.22 14 14.5V17H11V14.5Z" fill="#1C2331"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">SayaSky</span>
+          <span class="brand-sub" data-i18n="brandSub">Independent App Studio</span>
+        </span>
+      </a>
 
-    <h2>1. Information Collection and Use</h2>
-    <p>We do not collect personally identifiable information (PII) from app users such as names, email addresses, or phone numbers. To maintain app stability and performance, Kiddy Zone Town uses Google Firebase Analytics for anonymized technical diagnostics (device type, OS, app usage metrics, anonymized installation IDs, and crash reports) strictly to support internal operations. We do not use this data for behavioral advertising or user profiling.</p>
-    <p>For our internal brand publishing tools (such as Kiddy Zone Publisher), authorization tokens are stored securely on our private server solely to publish our own official educational videos to authorized SayaSky channels. We do not access, sell, or share third-party user data.</p>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="/" data-i18n="navHome">Home</a>
+        <a class="nav-link is-active" href="/privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a class="nav-link" href="/terms.html" data-i18n="navTerms">Terms of Service</a>
+      </nav>
 
-    <h2>2. Children's Privacy &amp; Compliance</h2>
-    <p>Kiddy Zone Town is designed for children and complies with COPPA, GDPR, and the Google Play Families Policy. We do not knowingly collect, store, or share personal information from children under 13.</p>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-sm btn-tonal header-support-btn" href="mailto:alsheikh0202@gmail.com?subject=Privacy%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+      </div>
+    </div>
+  </header>
 
-    <h2>3. Third-Party Services</h2>
-    <p>We use Google Firebase (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>) configured for children's privacy compliance, and official platform APIs (YouTube, TikTok, Meta) strictly for publishing our own official Kiddy Zone Town content.</p>
+  <main class="legal-main">
+    <div class="container-narrow">
+      <a class="back-link" href="/">
+        <svg class="icon-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span data-i18n="backHome">Back to SayaSky Home</span>
+      </a>
 
-    <h2>4. Data Security &amp; Retention</h2>
-    <p>All data transmitted is encrypted over HTTPS. Diagnostics are retained only in aggregate form under standard retention policies.</p>
+      <section class="legal-hero">
+        <span class="pill pill-sage" data-i18n="heroBadge">SayaSky &amp; Kiddy Zone Town</span>
+        <h1 data-i18n="heroTitle">Privacy Policy</h1>
+        <p data-i18n="heroIntro">
+          SayaSky ("we", "our", or "us") is committed to protecting the privacy of families and children. This Privacy Policy explains how information is handled across Kiddy Zone Town (com.sayasky.kiddyzonetown), this website, and authorized SayaSky operational tools.
+        </p>
+        <div class="legal-meta">
+          <span data-i18n="metaEffective">Effective Date: February 18, 2026</span>
+          <span aria-hidden="true">&middot;</span>
+          <span data-i18n="metaUpdated">Last Updated: December 26, 2026</span>
+        </div>
 
-    <h2>5. Your Rights &amp; Contact</h2>
-    <p>Parents, guardians, or users may <a href="mailto:alsheikh0202@gmail.com">contact our support team</a> at any time to inquire about data or request deletion.</p>
+        <div class="legal-summary-grid">
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum1Title">Zero Child PII</strong>
+            <span data-i18n="sum1Desc">No names, emails, phone numbers, photos, or location data collected from children.</span>
+          </div>
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum2Title">Zero Ads &amp; Zero Data Sales</strong>
+            <span data-i18n="sum2Desc">No third-party ad networks, no behavioral tracking, and we never sell user data.</span>
+          </div>
+          <div class="legal-summary-tile">
+            <strong data-i18n="sum3Title">Google Play Billing Only</strong>
+            <span data-i18n="sum3Desc">Optional parent-gated Kiddy Zone Plus purchases are processed solely by Google Play.</span>
+          </div>
+        </div>
+      </section>
 
-    <footer>
-      <a href="/">Home</a> &middot; <a href="/terms.html">Terms of Service</a> &middot; <a href="mailto:alsheikh0202@gmail.com">Contact Support</a>
-    </footer>
+      <article class="legal-doc">
+        <section class="legal-section">
+          <h2><span class="section-num">1</span><span data-i18n="s1Title">Children's Privacy &amp; Zero Personal Information</span></h2>
+          <p data-i18n="s1p1">
+            Kiddy Zone Town is designed for families and children in compliance with COPPA (Children's Online Privacy Protection Act), GDPR, and the Google Play Families Policy. We do not knowingly collect, request, store, or share personally identifiable information (PII) from children or app users — including real names, email addresses, phone numbers, precise geolocation, audio recordings, or contact lists.
+          </p>
+          <p data-i18n="s1p2">
+            Any local child profile nickname, selected language, or game progress created inside Kiddy Zone Town stays strictly on the user's device and is never transmitted to SayaSky servers.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">2</span><span data-i18n="s2Title">Non-Advertising App Analytics &amp; Stability Diagnostics</span></h2>
+          <p data-i18n="s2p1">
+            To keep Kiddy Zone Town stable, fast, and pedagogically effective, we use Google Firebase Analytics and Firebase Crashlytics configured strictly for non-advertising, internal-operations use:
+          </p>
+          <ul class="legal-list">
+            <li><strong data-i18n="s2li1Label">What is processed:</strong> <span data-i18n="s2li1Body">Anonymized crash logs, device model, OS version, app version, anonymized installation identifiers, and aggregate feature-usage events (such as which learning game was opened or if an error occurred).</span></li>
+            <li><strong data-i18n="s2li2Label">How it is used:</strong> <span data-i18n="s2li2Body">Strictly to diagnose crashes, improve app stability, optimize audio/visual performance, and enhance the learning experience.</span></li>
+            <li><strong data-i18n="s2li3Label">What we never do:</strong> <span data-i18n="s2li3Body">Zero third-party advertising SDKs, zero personalized ad targeting, zero cross-app behavioral profiling, and zero sale, rental, or commercial sharing of any data.</span></li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">3</span><span data-i18n="s3Title">Google Play Billing &amp; Kiddy Zone Plus</span></h2>
+          <p data-i18n="s3p1">
+            Kiddy Zone Town offers optional paid upgrades under Kiddy Zone Plus — including Annual (with an eligible 7-day free trial), Monthly, Lifetime Family unlock, and optional Season Packs — accessible strictly behind a Parental Gate.
+          </p>
+          <ul class="legal-list">
+            <li><strong data-i18n="s3li1Label">Payment Security:</strong> <span data-i18n="s3li1Body">All transactions are processed directly by Google Play Billing. SayaSky never receives, views, or stores credit card details, bank credentials, or billing addresses.</span></li>
+            <li><strong data-i18n="s3li2Label">Entitlement Verification:</strong> <span data-i18n="s3li2Body">The app uses non-personal Google Play purchase tokens solely to verify and restore your unlocked Kiddy Zone Plus subscription or Season Packs on your device.</span></li>
+            <li><strong data-i18n="s3li3Label">Managing Subscriptions &amp; Refunds:</strong> <span data-i18n="s3li3Body">Parents can manage or cancel subscriptions at any time in Google Play Store under Payments &amp; subscriptions &rarr; Subscriptions. Refund requests are governed by the Google Play Refund Policy.</span></li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">4</span><span data-i18n="s4Title">Dynamic Educational Content &amp; Third-Party Services</span></h2>
+          <p data-i18n="s4p1">
+            Optional educational packs (such as Kindness School story audio and seasonal content updates) may be downloaded over encrypted HTTPS from static content delivery infrastructure without sending personal child data.
+          </p>
+          <p>
+            <span data-i18n="s4p2Pre">We rely on Google Firebase (</span><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" data-i18n="s4p2Link">Google Privacy Policy</a><span data-i18n="s4p2Post">) configured for children's privacy compliance, and Google Play Billing for purchase processing. For SayaSky's internal brand publishing tools (such as Kiddy Zone Publisher), authorization tokens are stored securely on our private server solely to publish our own official educational videos to authorized SayaSky channels; we never access, sell, or share third-party user accounts or data.</span>
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">5</span><span data-i18n="s5Title">Data Security, Retention &amp; Parental Rights</span></h2>
+          <p data-i18n="s5p1">
+            All network communications are encrypted in transit using HTTPS/TLS. Anonymized stability diagnostics are retained only in aggregate form under standard Firebase retention windows. Local app progress can be cleared at any time by clearing app data or uninstalling the application.
+          </p>
+          <p data-i18n="s5p2">
+            If you email our support team, your email address is used exclusively to respond to your inquiry and is never shared with marketers or third parties. Parents and guardians may request information or deletion of any support correspondence at any time.
+          </p>
+          <div class="legal-callout">
+            <span data-i18n="s5Callout">Have a privacy question or deletion request?</span>
+            <a href="mailto:alsheikh0202@gmail.com?subject=Privacy%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+          </div>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="section-num">6</span><span data-i18n="s6Title">Policy Updates</span></h2>
+          <p data-i18n="s6p1">
+            We may update this Privacy Policy as our apps evolve or as regulatory requirements change. The latest effective date is always displayed at the top of this page.
+          </p>
+        </section>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <span class="brand-mark" style="width:30px;height:30px;border-radius:10px;" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M5 14.5C5 10.36 8.36 7 12.5 7H19V10H12.5C10.01 10 8 12.01 8 14.5V17H5V14.5Z" fill="#1C2331"/>
+              <path d="M11 14.5C11 12.57 12.57 11 14.5 11H19V14H14.5C14.22 14 14 14.22 14 14.5V17H11V14.5Z" fill="#1C2331"/>
+            </svg>
+          </span>
+          <span data-i18n="footerCopy">&copy; 2026 SayaSky. Independent Mobile App Studio.</span>
+        </div>
+        <div class="footer-links">
+          <a href="/" data-i18n="navHome">Home</a>
+          <a href="/privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+          <a href="/terms.html" data-i18n="navTerms">Terms of Service</a>
+          <a href="mailto:alsheikh0202@gmail.com?subject=Privacy%20Inquiry%20-%20SayaSky" data-i18n="contactSupport">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const dict = {
+        en: {
+          pageTitle: "Privacy Policy — SayaSky & Kiddy Zone Town",
+          brandSub: "Independent App Studio",
+          navHome: "Home",
+          navPrivacy: "Privacy Policy",
+          navTerms: "Terms of Service",
+          contactSupport: "Contact Support",
+          backHome: "Back to SayaSky Home",
+          heroBadge: "SayaSky & Kiddy Zone Town",
+          heroTitle: "Privacy Policy",
+          heroIntro: "SayaSky (\"we\", \"our\", or \"us\") is committed to protecting the privacy of families and children. This Privacy Policy explains how information is handled across Kiddy Zone Town (com.sayasky.kiddyzonetown), this website, and authorized SayaSky operational tools.",
+          metaEffective: "Effective Date: February 18, 2026",
+          metaUpdated: "Last Updated: December 26, 2026",
+          sum1Title: "Zero Child PII",
+          sum1Desc: "No names, emails, phone numbers, photos, or location data collected from children.",
+          sum2Title: "Zero Ads & Zero Data Sales",
+          sum2Desc: "No third-party ad networks, no behavioral tracking, and we never sell user data.",
+          sum3Title: "Google Play Billing Only",
+          sum3Desc: "Optional parent-gated Kiddy Zone Plus purchases are processed solely by Google Play.",
+          s1Title: "Children's Privacy & Zero Personal Information",
+          s1p1: "Kiddy Zone Town is designed for families and children in compliance with COPPA (Children's Online Privacy Protection Act), GDPR, and the Google Play Families Policy. We do not knowingly collect, request, store, or share personally identifiable information (PII) from children or app users — including real names, email addresses, phone numbers, precise geolocation, audio recordings, or contact lists.",
+          s1p2: "Any local child profile nickname, selected language, or game progress created inside Kiddy Zone Town stays strictly on the user's device and is never transmitted to SayaSky servers.",
+          s2Title: "Non-Advertising App Analytics & Stability Diagnostics",
+          s2p1: "To keep Kiddy Zone Town stable, fast, and pedagogically effective, we use Google Firebase Analytics and Firebase Crashlytics configured strictly for non-advertising, internal-operations use:",
+          s2li1Label: "What is processed:",
+          s2li1Body: "Anonymized crash logs, device model, OS version, app version, anonymized installation identifiers, and aggregate feature-usage events (such as which learning game was opened or if an error occurred).",
+          s2li2Label: "How it is used:",
+          s2li2Body: "Strictly to diagnose crashes, improve app stability, optimize audio/visual performance, and enhance the learning experience.",
+          s2li3Label: "What we never do:",
+          s2li3Body: "Zero third-party advertising SDKs, zero personalized ad targeting, zero cross-app behavioral profiling, and zero sale, rental, or commercial sharing of any data.",
+          s3Title: "Google Play Billing & Kiddy Zone Plus",
+          s3p1: "Kiddy Zone Town offers optional paid upgrades under Kiddy Zone Plus — including Annual (with an eligible 7-day free trial), Monthly, Lifetime Family unlock, and optional Season Packs — accessible strictly behind a Parental Gate.",
+          s3li1Label: "Payment Security:",
+          s3li1Body: "All transactions are processed directly by Google Play Billing. SayaSky never receives, views, or stores credit card details, bank credentials, or billing addresses.",
+          s3li2Label: "Entitlement Verification:",
+          s3li2Body: "The app uses non-personal Google Play purchase tokens solely to verify and restore your unlocked Kiddy Zone Plus subscription or Season Packs on your device.",
+          s3li3Label: "Managing Subscriptions & Refunds:",
+          s3li3Body: "Parents can manage or cancel subscriptions at any time in Google Play Store under Payments & subscriptions → Subscriptions. Refund requests are governed by the Google Play Refund Policy.",
+          s4Title: "Dynamic Educational Content & Third-Party Services",
+          s4p1: "Optional educational packs (such as Kindness School story audio and seasonal content updates) may be downloaded over encrypted HTTPS from static content delivery infrastructure without sending personal child data.",
+          s4p2Pre: "We rely on Google Firebase (",
+          s4p2Link: "Google Privacy Policy",
+          s4p2Post: ") configured for children's privacy compliance, and Google Play Billing for purchase processing. For SayaSky's internal brand publishing tools (such as Kiddy Zone Publisher), authorization tokens are stored securely on our private server solely to publish our own official educational videos to authorized SayaSky channels; we never access, sell, or share third-party user accounts or data.",
+          s5Title: "Data Security, Retention & Parental Rights",
+          s5p1: "All network communications are encrypted in transit using HTTPS/TLS. Anonymized stability diagnostics are retained only in aggregate form under standard Firebase retention windows. Local app progress can be cleared at any time by clearing app data or uninstalling the application.",
+          s5p2: "If you email our support team, your email address is used exclusively to respond to your inquiry and is never shared with marketers or third parties. Parents and guardians may request information or deletion of any support correspondence at any time.",
+          s5Callout: "Have a privacy question or deletion request?",
+          s6Title: "Policy Updates",
+          s6p1: "We may update this Privacy Policy as our apps evolve or as regulatory requirements change. The latest effective date is always displayed at the top of this page.",
+          footerCopy: "© 2026 SayaSky. Independent Mobile App Studio."
+        },
+        ar: {
+          pageTitle: "سياسة الخصوصية — ساياسكاي و Kiddy Zone Town",
+          brandSub: "استوديو تطبيقات مستقل",
+          navHome: "الرئيسية",
+          navPrivacy: "سياسة الخصوصية",
+          navTerms: "شروط الاستخدام",
+          contactSupport: "تواصل مع الدعم",
+          backHome: "العودة إلى رئيسية ساياسكاي",
+          heroBadge: "ساياسكاي و Kiddy Zone Town",
+          heroTitle: "سياسة الخصوصية",
+          heroIntro: "تلتزم ساياسكاي بحماية خصوصية العائلات والأطفال. توضح سياسة الخصوصية هذه كيفية التعامل مع المعلومات في تطبيق Kiddy Zone Town (com.sayasky.kiddyzonetown) وهذا الموقع وأدوات التشغيل المعتمدة التابعة لساياسكاي.",
+          metaEffective: "تاريخ السريان: 18 فبراير 2026",
+          metaUpdated: "آخر تحديث: 26 ديسمبر 2026",
+          sum1Title: "صفر بيانات شخصية للأطفال",
+          sum1Desc: "لا نجمع أسماء أو بريداً إلكترونياً أو أرقام هواتف أو صوراً أو مواقع جغرافية من الأطفال.",
+          sum2Title: "بلا إعلانات وبلا بيع بيانات",
+          sum2Desc: "لا شبكات إعلانات خارجية، ولا تتبع سلوكي، ولا نبيع بيانات المستخدمين أبداً.",
+          sum3Title: "فوترة Google Play فقط",
+          sum3Desc: "مشتريات Kiddy Zone Plus الاختيارية محمية ببوابة للأهل وتُعالج عبر Google Play حصراً.",
+          s1Title: "خصوصية الأطفال وعدم جمع البيانات الشخصية",
+          s1p1: "صُمم تطبيق Kiddy Zone Town للعائلات والأطفال وفقاً لقانون COPPA واللائحة العامة لحماية البيانات GDPR وسياسة العائلة في Google Play. نحن لا نجمع أو نطلب أو نخزّن أو نشارك عن علم أي معلومات تعريف شخصية (PII) من الأطفال أو مستخدمي التطبيق — بما في ذلك الأسماء الحقيقية أو البريد الإلكتروني أو أرقام الهواتف أو الموقع الجغرافي الدقيق أو التسجيلات الصوتية أو جهات الاتصال.",
+          s1p2: "يبقى أي اسم مستعار محلي لملف الطفل أو اللغة المختارة أو تقدم اللعب داخل التطبيق محفوظاً على جهاز المستخدم فقط، ولا يُرسل أبداً إلى خوادم ساياسكاي.",
+          s2Title: "إحصاءات استقرار غير إعلانية وتحسين الأداء",
+          s2p1: "للحفاظ على استقرار Kiddy Zone Town وسرعته وجودة تجربته التعليمية، نستخدم Firebase Analytics و Firebase Crashlytics من Google بإعدادات مخصصة حصراً للعمليات الداخلية غير الإعلانية:",
+          s2li1Label: "ما تتم معالجته:",
+          s2li1Body: "سجلات الأعطال مجهولة الهوية، ونوع الجهاز، وإصدار نظام التشغيل والتطبيق، ومعرّفات التثبيت مجهولة الهوية، وأحداث الاستخدام الإجمالية (مثل فتح لعبة تعليمية أو حدوث خطأ تقني).",
+          s2li2Label: "كيف تُستخدم:",
+          s2li2Body: "حصراً لتشخيص الأعطال، وتحسين استقرار التطبيق وأداء الصوت والرسوميات، وتطوير تجربة التعلّم.",
+          s2li3Label: "ما لا نفعله أبداً:",
+          s2li3Body: "صفر حزم إعلانات خارجية، صفر استهداف إعلاني مخصص، صفر تتبع سلوكي عبر التطبيقات، وصفر بيع أو تأجير أو مشاركة تجارية لأي بيانات.",
+          s3Title: "فواتير Google Play وباقة Kiddy Zone Plus",
+          s3p1: "يوفّر Kiddy Zone Town ترقيات مدفوعة اختيارية ضمن Kiddy Zone Plus — تشمل الاشتراك السنوي (مع تجربة مجانية لمدة 7 أيام للمشتركين المؤهلين)، والاشتراك الشهري، وفتح العائلة مدى الحياة، وحزم المواسم الاختيارية — ولا يمكن الوصول إليها إلا عبر بوابة للأهل.",
+          s3li1Label: "أمان الدفع:",
+          s3li1Body: "تُعالج جميع المعاملات مباشرة عبر نظام فواتير Google Play. لا تتلقى ساياسكاي ولا تطّلع ولا تخزّن تفاصيل بطاقات الدفع أو البيانات البنكية أو عناوين الفوترة.",
+          s3li2Label: "التحقق من الصلاحية:",
+          s3li2Body: "يستخدم التطبيق رموز شراء غير شخصية من Google Play حصراً للتحقق من اشتراك Kiddy Zone Plus أو حزم المواسم واستعادتها على جهازك.",
+          s3li3Label: "إدارة الاشتراكات والاسترداد:",
+          s3li3Body: "يمكن للأهل إدارة الاشتراكات أو إلغاؤها في أي وقت عبر متجر Google Play ضمن الدفعات والاشتراكات ← الاشتراكات. وتخضع طلبات الاسترداد لسياسة الاسترداد في Google Play.",
+          s4Title: "المحتوى التعليمي الديناميكي والخدمات الخارجية",
+          s4p1: "قد يتم تنزيل الحزم التعليمية الاختيارية (مثل صوتيات قصص مدرسة اللطف وتحديثات المواسم) عبر اتصال HTTPS مشفّر من بنية توزيع محتوى ثابتة دون إرسال أي بيانات شخصية عن الطفل.",
+          s4p2Pre: "نعتمد على Google Firebase (",
+          s4p2Link: "سياسة خصوصية Google",
+          s4p2Post: ") بإعدادات متوافقة مع خصوصية الأطفال، وعلى فواتير Google Play لمعالجة المشتريات. أما بالنسبة لأدوات النشر الداخلية الخاصة بعلامة ساياسكاي، فتُحفظ رموز التفويض بأمان على خادمنا الخاص حصراً لنشر مقاطعنا التعليمية الرسمية على قنوات ساياسكاي المعتمدة، ولا نصل إلى بيانات أي مستخدم خارجي أو نبيعها أو نشاركها.",
+          s5Title: "أمان البيانات والاحتفاظ بها وحقوق الأهل",
+          s5p1: "تُشفّر جميع اتصالات الشبكة أثناء النقل عبر HTTPS/TLS. وتُحفظ إحصاءات الاستقرار مجهولة الهوية بصورة إجمالية فقط وفق فترات الاحتفاظ القياسية في Firebase. ويمكن مسح تقدم التطبيق المحلي في أي وقت عبر مسح بيانات التطبيق أو إزالته.",
+          s5p2: "عند مراسلتك لفريق الدعم، يُستخدم بريدك الإلكتروني حصراً للرد على استفسارك ولا يُشارك مع أي جهة تسويقية أو طرف ثالث. ويحق للأهل طلب الاستفسار أو حذف مراسلات الدعم في أي وقت.",
+          s5Callout: "هل لديك استفسار حول الخصوصية أو طلب حذف؟",
+          s6Title: "تحديثات السياسة",
+          s6p1: "قد نقوم بتحديث سياسة الخصوصية هذه مع تطور تطبيقاتنا أو تغيّر المتطلبات التنظيمية، ويظهر دائماً أحدث تاريخ تحديث في أعلى هذه الصفحة.",
+          footerCopy: "© 2026 ساياسكاي (SayaSky). استوديو تطبيقات مستقل."
+        }
+      };
+
+      const buttons = document.querySelectorAll("[data-lang-btn]");
+      function applyLang(lang) {
+        const chosen = lang === "ar" ? "ar" : "en";
+        const strings = dict[chosen];
+        document.documentElement.lang = chosen;
+        document.documentElement.dir = chosen === "ar" ? "rtl" : "ltr";
+        document.title = strings.pageTitle;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (Object.prototype.hasOwnProperty.call(strings, key)) {
+            el.textContent = strings[key];
+          }
+        });
+        buttons.forEach(function (btn) {
+          const active = btn.getAttribute("data-lang-btn") === chosen;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        try {
+          localStorage.setItem("sayasky_lang", chosen);
+        } catch (e) {}
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-lang-btn"));
+        });
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const paramLang = params.get("lang");
+      let saved = null;
+      try {
+        saved = localStorage.getItem("sayasky_lang");
+      } catch (e) {}
+      if (paramLang === "ar" || paramLang === "en") {
+        applyLang(paramLang);
+      } else if (saved === "ar") {
+        applyLang("ar");
+      }
+    })();
+  </script>
 </body>
 </html>
